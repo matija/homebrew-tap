@@ -1,9 +1,9 @@
 cask "esploro" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.2"
-  sha256 arm:   "029ae1f9ac32a0c756c1df60a0f67f8b9c79508ae012dc985a05b6a96a938cba",
-         intel: "5ef701285df191052e1b85d0cb30a8b51996d64409c47f14ce59ed2688579e57"
+  version "0.12.1"
+  sha256 arm:   "5cd2731c9e64989e169b37fe07b618faba43115ed8cabd95578d23f2984818ac",
+         intel: "f29cccf3ed8f8687c311b3d12677f24f50cab59430226b1e591c583a7dadf668"
 
   url "https://github.com/matija/esploro/releases/download/#{version}/Esploro_#{version}_#{arch}.dmg"
   name "Esploro"
